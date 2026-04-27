@@ -42,10 +42,6 @@ ENV/
 *.sqlite
 *.sqlite3
 
-# Alembic
-alembic/versions/*.py
-!alembic/versions/.gitkeep
-
 # Logs
 *.log
 
